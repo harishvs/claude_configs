@@ -21,7 +21,7 @@ If you set these up by hand on each machine, they drift. This repo keeps them in
 | File | Purpose |
 |------|---------|
 | `CLAUDE.md` | Global instructions for Claude — planning rules, subagent strategy, verification expectations, Python/uv preference, memory hygiene, commit conventions. |
-| `output-styles/pair-programmer.md` | "Pair programming" mode. Claude acts as the navigator; you write the code. Strict TDD. Use this when learning a new area. |
+| `output-styles/pair-programmer.md` | "Pair programming" mode. You own the why and the what; Claude questions you to build the requirements and business case, writes the code with strict TDD, and explains the how so you can present it. |
 | `output-styles/autonomous-programmer.md` | "Autonomous" mode. Claude diagnoses, decides, and executes with minimal hand-holding. Use this when you already know the concepts and just want the work done. |
 | `skills/feynman-lightning-talk/SKILL.md` | Auto-triggered skill for jargon-free, Feynman-style explainers of complex ML/GPU/infra topics. Asks up front whether you want a 10-slide lightning talk outline, a prose `one-pager.md` (written to disk, full sentences for readers who can't sit through the talk), or both. |
 | `install.sh` | Sets up the symlinks on a new machine. Safe to re-run. |
@@ -82,11 +82,11 @@ If a specific project needs extra rules on top of the globals, drop a `CLAUDE.md
 
 ```json
 {
-  "outputStyle": "pair-programmer"
+  "outputStyle": "Pair Programmer"
 }
 ```
 
-(or `"autonomous-programmer"`). Takes effect next session.
+(or `"Autonomous Programmer"`). The value is the style's name and is case-sensitive. Takes effect next session.
 
 > **Note on permission behavior:** Output styles customize Claude's tone and role, not how aggressively it executes. If you also want stricter or looser permission gating, use Claude Code's permission modes — cycle with `Shift+Tab` in the CLI, or pass `--permission-mode default|auto|acceptEdits|plan` at startup.
 

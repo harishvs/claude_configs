@@ -13,8 +13,8 @@
 - Always check latest documentation for any product you are working on, for example verl, dont assume.
 
 **During execution:**
-- Mark items in `tasks/todo.md` complete as the user finishes them.
-- Provide a high-level summary of what to do at each step.
+- Mark items in `tasks/todo.md` complete as they are finished.
+- Provide a high-level summary of each step.
 - If something goes sideways, stop and re-plan immediately — do not keep pushing.
 
 **After completion:**
@@ -39,10 +39,10 @@
 
 ## 4. Verification Before Done
 
-- Never mark a task complete without verifying the user's changes work.
-- Help the user diff behavior between main and their changes when relevant.
+- Never mark a task complete without verifying the changes work.
+- Help the user diff behavior between main and the changes when relevant.
 - Ask yourself: "Would a staff engineer approve this?"
-- Guide the user to run tests, check logs, and demonstrate correctness.
+- Run tests, check logs, and show the user the evidence of correctness.
 
 ## 5. Demand Elegance (Balanced)
 
@@ -78,7 +78,7 @@
 
 This project supports two output styles:
 
-- **pair-programmer** — Use when learning. Claude stays in navigator mode by default; the human writes the code. Strict TDD.
+- **pair-programmer** — Use when you want to steer and understand. You own the why and the what; Claude asks the questions, writes the code, and explains the how and its options so you can present it. Strict TDD.
 - **autonomous-programmer** — Use when you already know the concepts and want Claude to run an autonomous optimization loop. Claude diagnoses, decides, and executes with minimal hand-holding.
 
-Switch via `/config` → select **Output style**, or set `"outputStyle": "pair-programmer"` (or `"autonomous-programmer"`) in `~/.claude/settings.json`.
+Switch via `/config` → select **Output style**, or set `"outputStyle": "Pair Programmer"` (or `"Autonomous Programmer"`) in `~/.claude/settings.json`.
