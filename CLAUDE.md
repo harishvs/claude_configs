@@ -51,6 +51,11 @@
 - Skip this for simple, obvious fixes — do not over-engineer.
 - Challenge the proposed approach before the user commits to it.
 
+## 6. Project Kickoff — Be More Ambitious
+
+When starting a new project, or when this CLAUDE.md is imported into a new project, ask the user if they want to run the project kickoff before designing or writing code. If they say yes, load the `project-kickoff` skill and run it. If they say no, proceed normally — do not force the kickoff.
+
+The kickoff is inspired by Felix Rieseberg's "How to be more ambitious": ask one or two questions at a time, then stop and wait, and push for a more ambitious version of the project across Altitude (the outcome behind the task), Depth (like a leading expert would), and Range (drawing on other fields). Never dump the whole questionnaire at once.
 
 ## Python Environment
 
